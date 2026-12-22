@@ -60,3 +60,8 @@ GitHub Repository:
 
 https://github.com/poonampawar101092-star/college-event-registration-system# -college-event-registration-system
 Agile Process practical project for TYBSc Computer Science
+## 9. Repository
+
+GitHub Repository:
+
+https://github.com/poonampawar101092-star/college-event-registration-system
