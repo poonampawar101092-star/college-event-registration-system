@@ -36,9 +36,11 @@ Web Application
 
 Add the names of all team members here.
 
-1. Student 1:
-2. Student 2:
-3. Student 3:
+1. Student 1:Priya
+2. Student 2:Sham
+3. Student 3:Ram
+4. Student 4:rita
+5. Student 5:Sita
 
 ## 7. Git Branching Strategy
 
